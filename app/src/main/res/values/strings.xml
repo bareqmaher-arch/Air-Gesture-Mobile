@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestures Air</string>
+    <string name="accessibility_description">
+        Enables Gestures Air to simulate swipe gestures so you can navigate
+        Instagram Reels and TikTok using hand gestures detected by your camera.
+        Show 1 finger to go to the next reel, 2 fingers to go back.
+    </string>
+</resources>

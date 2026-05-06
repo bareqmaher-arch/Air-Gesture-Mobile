@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Hand icon in brand cyan -->
+    <path
+        android:fillColor="#00d4ff"
+        android:pathData="M54,20 C54,20 44,20 44,30 L44,55 C44,55 36,50 33,53 C30,56 36,65 42,70 L42,88 L66,88 L66,65 C72,60 76,52 76,44 L76,30 C76,20 66,20 66,27 L66,20 C66,20 56,20 56,27 L56,20 Z" />
+</vector>

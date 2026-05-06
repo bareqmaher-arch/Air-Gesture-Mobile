@@ -1,0 +1,20 @@
+# Android build artifacts
+build/
+.gradle/
+
+# Local config (contains user's SDK path)
+local.properties
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# MediaPipe model (large binary — download separately per README)
+app/src/main/assets/hand_landmarker.task
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

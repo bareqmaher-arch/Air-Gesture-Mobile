@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="68dp"
+    android:layout_height="68dp">
+
+    <!-- Main circle button -->
+    <TextView
+        android:id="@+id/tvIcon"
+        android:layout_width="68dp"
+        android:layout_height="68dp"
+        android:background="@drawable/overlay_bg"
+        android:gravity="center"
+        android:text="✋"
+        android:textSize="30sp"
+        android:textColor="#00d4ff"
+        android:elevation="8dp" />
+
+    <!-- Progress % shown in corner -->
+    <TextView
+        android:id="@+id/tvProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="4dp"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:textColor="#ffffff"
+        android:background="#AA000000"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="1dp"
+        android:text="" />
+
+</FrameLayout>
